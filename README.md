@@ -218,3 +218,7 @@ Replace `RUN_ID` with the ID printed by the interrupted run. Use the same workin
 - Live OpenAI calls, MCP transport, Docker deployment and hosted CI have not been verified. Live filing ingestion, vector memory, LangGraph, distributed workers and public benchmark evaluation are outside the current implementation.
 
 [Further design notes](DESIGN.md)
+
+## Author
+
+K VINAY REDDY
