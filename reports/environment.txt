@@ -1,0 +1,7 @@
+Python 3.13.5
+fastapi==0.128.2
+uvicorn==0.48.0
+pydantic==2.13.5
+openai: not installed; optional live integration not tested
+httpx==0.28.1
+pytest==9.0.2

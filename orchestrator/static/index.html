@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Orchestrator | Run console
+  </title>
+  <link href="/static/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Orchestrator
+   </h1>
+   <small>
+    Financial intelligence &middot; workflow console
+   </small>
+  </header>
+  <main>
+   <aside>
+    <section>
+     <h2>
+      New run
+     </h2>
+     <label for="goal">
+      Research goal
+     </label>
+     <textarea id="goal" rows="4">Compare Microsoft, Alphabet and Meta R&amp;D share of revenue in 2022&ndash;2024</textarea>
+     <p>
+      Historical FY2022&ndash;2024 only. Supports revenue, R&amp;D, share and year-over-year growth.
+     </p>
+     <label for="planner">
+      Planner
+     </label>
+     <select id="planner">
+      <option value="rules">
+       Rules (offline)
+      </option>
+      <option value="llm">
+       OpenAI (configured server)
+      </option>
+     </select>
+     <label for="fault">
+      Failure injection
+     </label>
+     <select id="fault">
+      <option>
+       none
+      </option>
+      <option>
+       timeout
+      </option>
+      <option>
+       corrupt
+      </option>
+      <option>
+       crash
+      </option>
+      <option>
+       injection
+      </option>
+      <option>
+       missing
+      </option>
+      <option>
+       conflict
+      </option>
+     </select>
+     <label>
+      <input id="approvalFlag" style="width:auto" type="checkbox"/>
+      Require approval before report
+     </label>
+     <label for="key">
+      API key (if configured)
+     </label>
+     <input autocomplete="off" id="key" type="password"/>
+     <button id="start">
+      Start run
+     </button>
+     <button class="secondary" id="refresh">
+      Refresh history
+     </button>
+     <p id="error">
+     </p>
+    </section>
+    <section>
+     <h2>
+      Recent runs
+     </h2>
+     <div id="history">
+     </div>
+    </section>
+   </aside>
+   <article>
+    <section>
+     <h2>
+      Execution
+     </h2>
+     <div id="status">
+      No run selected
+     </div>
+     <p id="runid">
+     </p>
+     <div class="metric">
+      <div>
+       <strong id="nodes">
+        0
+       </strong>
+       Completed nodes
+      </div>
+      <div>
+       <strong id="retry">
+        0
+       </strong>
+       Retries
+      </div>
+      <div>
+       <strong id="tokens">
+        0
+       </strong>
+       LLM tokens
+      </div>
+     </div>
+     <div id="graph">
+     </div>
+     <div id="approval">
+      <button id="approve">
+       Approve report
+      </button>
+      <button class="danger" id="reject">
+       Reject
+      </button>
+     </div>
+     <button id="resume" style="display:none">
+      Resume run
+     </button>
+    </section>
+    <section>
+     <h2>
+      Verified financial report
+     </h2>
+     <div id="report">
+      Complete a run to see results.
+     </div>
+    </section>
+    <section>
+     <h2>
+      Execution trace
+     </h2>
+     <div id="events">
+      No events
+     </div>
+    </section>
+   </article>
+  </main>
+  <script defer="" src="/static/app.js">
+  </script>
+ </body>
+</html>
+

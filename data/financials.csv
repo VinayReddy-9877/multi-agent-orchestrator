@@ -1,0 +1,10 @@
+company,year,fiscal_end,revenue,rd,source
+MSFT,2022,2022-06-30,198270,24512,https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm
+MSFT,2023,2023-06-30,211915,27195,https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm
+MSFT,2024,2024-06-30,245122,29510,https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm
+GOOGL,2022,2022-12-31,282836,39500,https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm
+GOOGL,2023,2023-12-31,307394,45427,https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm
+GOOGL,2024,2024-12-31,350018,49326,https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm
+META,2022,2022-12-31,116609,35338,https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+META,2023,2023-12-31,134902,38483,https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+META,2024,2024-12-31,164501,43873,https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm

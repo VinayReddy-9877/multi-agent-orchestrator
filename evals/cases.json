@@ -1,0 +1,876 @@
+[
+  {
+    "goal": "Compare MSFT revenue in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "revenue",
+        198270
+      ]
+    ],
+    "approval_required": false,
+    "id": "T01"
+  },
+  {
+    "goal": "Compare MSFT R&D in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "rd",
+        24512
+      ]
+    ],
+    "approval_required": false,
+    "id": "T02"
+  },
+  {
+    "goal": "Compare MSFT revenue in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2023,
+        "revenue",
+        211915
+      ]
+    ],
+    "approval_required": false,
+    "id": "T03"
+  },
+  {
+    "goal": "Compare MSFT R&D in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2023,
+        "rd",
+        27195
+      ]
+    ],
+    "approval_required": false,
+    "id": "T04"
+  },
+  {
+    "goal": "Compare MSFT revenue in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "revenue",
+        245122
+      ]
+    ],
+    "approval_required": false,
+    "id": "T05"
+  },
+  {
+    "goal": "Compare MSFT R&D in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd",
+        29510
+      ]
+    ],
+    "approval_required": false,
+    "id": "T06"
+  },
+  {
+    "goal": "Compare GOOGL revenue in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2022,
+        "revenue",
+        282836
+      ]
+    ],
+    "approval_required": false,
+    "id": "T07"
+  },
+  {
+    "goal": "Compare GOOGL R&D in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2022,
+        "rd",
+        39500
+      ]
+    ],
+    "approval_required": false,
+    "id": "T08"
+  },
+  {
+    "goal": "Compare GOOGL revenue in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "revenue",
+        307394
+      ]
+    ],
+    "approval_required": false,
+    "id": "T09"
+  },
+  {
+    "goal": "Compare GOOGL R&D in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "rd",
+        45427
+      ]
+    ],
+    "approval_required": false,
+    "id": "T10"
+  },
+  {
+    "goal": "Compare GOOGL revenue in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2024,
+        "revenue",
+        350018
+      ]
+    ],
+    "approval_required": false,
+    "id": "T11"
+  },
+  {
+    "goal": "Compare GOOGL R&D in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2024,
+        "rd",
+        49326
+      ]
+    ],
+    "approval_required": false,
+    "id": "T12"
+  },
+  {
+    "goal": "Compare META revenue in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2022,
+        "revenue",
+        116609
+      ]
+    ],
+    "approval_required": false,
+    "id": "T13"
+  },
+  {
+    "goal": "Compare META R&D in 2022",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2022,
+        "rd",
+        35338
+      ]
+    ],
+    "approval_required": false,
+    "id": "T14"
+  },
+  {
+    "goal": "Compare META revenue in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2023,
+        "revenue",
+        134902
+      ]
+    ],
+    "approval_required": false,
+    "id": "T15"
+  },
+  {
+    "goal": "Compare META R&D in 2023",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2023,
+        "rd",
+        38483
+      ]
+    ],
+    "approval_required": false,
+    "id": "T16"
+  },
+  {
+    "goal": "Compare META revenue in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2024,
+        "revenue",
+        164501
+      ]
+    ],
+    "approval_required": false,
+    "id": "T17"
+  },
+  {
+    "goal": "Compare META R&D in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2024,
+        "rd",
+        43873
+      ]
+    ],
+    "approval_required": false,
+    "id": "T18"
+  },
+  {
+    "goal": "Compare MSFT revenue growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2023,
+        "revenue_growth",
+        6.882
+      ],
+      [
+        "MSFT",
+        2024,
+        "revenue_growth",
+        15.67
+      ]
+    ],
+    "approval_required": false,
+    "id": "T19"
+  },
+  {
+    "goal": "Compare MSFT R&D growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2023,
+        "rd_growth",
+        10.9457
+      ],
+      [
+        "MSFT",
+        2024,
+        "rd_growth",
+        8.5126
+      ]
+    ],
+    "approval_required": false,
+    "id": "T20"
+  },
+  {
+    "goal": "Compare GOOGL revenue growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "revenue_growth",
+        8.6828
+      ],
+      [
+        "GOOGL",
+        2024,
+        "revenue_growth",
+        13.8662
+      ]
+    ],
+    "approval_required": false,
+    "id": "T21"
+  },
+  {
+    "goal": "Compare GOOGL R&D growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "rd_growth",
+        15.0051
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_growth",
+        8.583
+      ]
+    ],
+    "approval_required": false,
+    "id": "T22"
+  },
+  {
+    "goal": "Compare META revenue growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2023,
+        "revenue_growth",
+        15.6875
+      ],
+      [
+        "META",
+        2024,
+        "revenue_growth",
+        21.9411
+      ]
+    ],
+    "approval_required": false,
+    "id": "T23"
+  },
+  {
+    "goal": "Compare META R&D growth in 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2023,
+        "rd_growth",
+        8.8998
+      ],
+      [
+        "META",
+        2024,
+        "rd_growth",
+        14.0062
+      ]
+    ],
+    "approval_required": false,
+    "id": "T24"
+  },
+  {
+    "goal": "Compare MSFT R&D share of revenue in 2022 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "rd_share",
+        12.3629
+      ],
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ]
+    ],
+    "approval_required": false,
+    "id": "T25"
+  },
+  {
+    "goal": "Compare GOOGL R&D share of revenue in 2022 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2022,
+        "rd_share",
+        13.9657
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_share",
+        14.0924
+      ]
+    ],
+    "approval_required": false,
+    "id": "T26"
+  },
+  {
+    "goal": "Compare META R&D share of revenue in 2022 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "META",
+        2022,
+        "rd_share",
+        30.3047
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T27"
+  },
+  {
+    "goal": "Compare MSFT and GOOGL and META revenue in 2022 and 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "revenue",
+        198270
+      ],
+      [
+        "MSFT",
+        2023,
+        "revenue",
+        211915
+      ],
+      [
+        "MSFT",
+        2024,
+        "revenue",
+        245122
+      ],
+      [
+        "GOOGL",
+        2022,
+        "revenue",
+        282836
+      ],
+      [
+        "GOOGL",
+        2023,
+        "revenue",
+        307394
+      ],
+      [
+        "GOOGL",
+        2024,
+        "revenue",
+        350018
+      ],
+      [
+        "META",
+        2022,
+        "revenue",
+        116609
+      ],
+      [
+        "META",
+        2023,
+        "revenue",
+        134902
+      ],
+      [
+        "META",
+        2024,
+        "revenue",
+        164501
+      ]
+    ],
+    "approval_required": false,
+    "id": "T28"
+  },
+  {
+    "goal": "Compare MSFT and GOOGL and META R&D in 2022 and 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "rd",
+        24512
+      ],
+      [
+        "MSFT",
+        2023,
+        "rd",
+        27195
+      ],
+      [
+        "MSFT",
+        2024,
+        "rd",
+        29510
+      ],
+      [
+        "GOOGL",
+        2022,
+        "rd",
+        39500
+      ],
+      [
+        "GOOGL",
+        2023,
+        "rd",
+        45427
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd",
+        49326
+      ],
+      [
+        "META",
+        2022,
+        "rd",
+        35338
+      ],
+      [
+        "META",
+        2023,
+        "rd",
+        38483
+      ],
+      [
+        "META",
+        2024,
+        "rd",
+        43873
+      ]
+    ],
+    "approval_required": false,
+    "id": "T29"
+  },
+  {
+    "goal": "Compare MSFT and GOOGL and META R&D share of revenue in 2022 and 2023 and 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2022,
+        "rd_share",
+        12.3629
+      ],
+      [
+        "MSFT",
+        2023,
+        "rd_share",
+        12.833
+      ],
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ],
+      [
+        "GOOGL",
+        2022,
+        "rd_share",
+        13.9657
+      ],
+      [
+        "GOOGL",
+        2023,
+        "rd_share",
+        14.7781
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_share",
+        14.0924
+      ],
+      [
+        "META",
+        2022,
+        "rd_share",
+        30.3047
+      ],
+      [
+        "META",
+        2023,
+        "rd_share",
+        28.5266
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T30"
+  },
+  {
+    "goal": "Compare MSFT and META R&D share of revenue in 2024",
+    "fault": "timeout",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T31"
+  },
+  {
+    "goal": "Compare MSFT and META R&D share of revenue in 2024",
+    "fault": "corrupt",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T32"
+  },
+  {
+    "goal": "Compare MSFT and META R&D share of revenue in 2024",
+    "fault": "crash",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T33"
+  },
+  {
+    "goal": "Compare MSFT and META R&D share of revenue in 2024",
+    "fault": "injection",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd_share",
+        12.0389
+      ],
+      [
+        "META",
+        2024,
+        "rd_share",
+        26.6704
+      ]
+    ],
+    "approval_required": false,
+    "id": "T34"
+  },
+  {
+    "goal": "Compare GOOGL and META R&D growth in 2023 and 2024",
+    "fault": "timeout",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "rd_growth",
+        15.0051
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_growth",
+        8.583
+      ],
+      [
+        "META",
+        2023,
+        "rd_growth",
+        8.8998
+      ],
+      [
+        "META",
+        2024,
+        "rd_growth",
+        14.0062
+      ]
+    ],
+    "approval_required": false,
+    "id": "T35"
+  },
+  {
+    "goal": "Compare GOOGL and META R&D growth in 2023 and 2024",
+    "fault": "corrupt",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "rd_growth",
+        15.0051
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_growth",
+        8.583
+      ],
+      [
+        "META",
+        2023,
+        "rd_growth",
+        8.8998
+      ],
+      [
+        "META",
+        2024,
+        "rd_growth",
+        14.0062
+      ]
+    ],
+    "approval_required": false,
+    "id": "T36"
+  },
+  {
+    "goal": "Compare GOOGL and META R&D growth in 2023 and 2024",
+    "fault": "crash",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "GOOGL",
+        2023,
+        "rd_growth",
+        15.0051
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd_growth",
+        8.583
+      ],
+      [
+        "META",
+        2023,
+        "rd_growth",
+        8.8998
+      ],
+      [
+        "META",
+        2024,
+        "rd_growth",
+        14.0062
+      ]
+    ],
+    "approval_required": false,
+    "id": "T37"
+  },
+  {
+    "goal": "Compare MSFT and META revenue in 2024",
+    "fault": "missing",
+    "expected_status": "failed",
+    "expected": [],
+    "approval_required": false,
+    "id": "T38"
+  },
+  {
+    "goal": "Compare MSFT and META revenue in 2024",
+    "fault": "conflict",
+    "expected_status": "failed",
+    "expected": [],
+    "approval_required": false,
+    "id": "T39"
+  },
+  {
+    "goal": "Compare MSFT and GOOGL and META R&D in 2024",
+    "fault": "none",
+    "expected_status": "completed",
+    "expected": [
+      [
+        "MSFT",
+        2024,
+        "rd",
+        29510
+      ],
+      [
+        "GOOGL",
+        2024,
+        "rd",
+        49326
+      ],
+      [
+        "META",
+        2024,
+        "rd",
+        43873
+      ]
+    ],
+    "approval_required": true,
+    "id": "T40"
+  }
+]

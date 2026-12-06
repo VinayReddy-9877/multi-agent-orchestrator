@@ -1,0 +1,168 @@
+{
+  "id": "24dd470b7f334eccb0076ab85a9bea4a",
+  "status": "completed",
+  "report": {
+    "claims": [
+      {
+        "company": "MSFT",
+        "year": 2022,
+        "metric": "rd_share",
+        "value": 12.3629,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "MSFT",
+            "year": 2022,
+            "fiscal_end": "2022-06-30",
+            "revenue": 198270,
+            "rd": 24512,
+            "source": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+          }
+        ]
+      },
+      {
+        "company": "MSFT",
+        "year": 2023,
+        "metric": "rd_share",
+        "value": 12.833,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "MSFT",
+            "year": 2023,
+            "fiscal_end": "2023-06-30",
+            "revenue": 211915,
+            "rd": 27195,
+            "source": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+          }
+        ]
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "metric": "rd_share",
+        "value": 12.0389,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "MSFT",
+            "year": 2024,
+            "fiscal_end": "2024-06-30",
+            "revenue": 245122,
+            "rd": 29510,
+            "source": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+          }
+        ]
+      },
+      {
+        "company": "GOOGL",
+        "year": 2022,
+        "metric": "rd_share",
+        "value": 13.9657,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "GOOGL",
+            "year": 2022,
+            "fiscal_end": "2022-12-31",
+            "revenue": 282836,
+            "rd": 39500,
+            "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+          }
+        ]
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "metric": "rd_share",
+        "value": 14.7781,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "GOOGL",
+            "year": 2023,
+            "fiscal_end": "2023-12-31",
+            "revenue": 307394,
+            "rd": 45427,
+            "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+          }
+        ]
+      },
+      {
+        "company": "GOOGL",
+        "year": 2024,
+        "metric": "rd_share",
+        "value": 14.0924,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "GOOGL",
+            "year": 2024,
+            "fiscal_end": "2024-12-31",
+            "revenue": 350018,
+            "rd": 49326,
+            "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+          }
+        ]
+      },
+      {
+        "company": "META",
+        "year": 2022,
+        "metric": "rd_share",
+        "value": 30.3047,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "META",
+            "year": 2022,
+            "fiscal_end": "2022-12-31",
+            "revenue": 116609,
+            "rd": 35338,
+            "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm"
+          }
+        ]
+      },
+      {
+        "company": "META",
+        "year": 2023,
+        "metric": "rd_share",
+        "value": 28.5266,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "META",
+            "year": 2023,
+            "fiscal_end": "2023-12-31",
+            "revenue": 134902,
+            "rd": 38483,
+            "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm"
+          }
+        ]
+      },
+      {
+        "company": "META",
+        "year": 2024,
+        "metric": "rd_share",
+        "value": 26.6704,
+        "unit": "%",
+        "evidence": [
+          {
+            "company": "META",
+            "year": 2024,
+            "fiscal_end": "2024-12-31",
+            "revenue": 164501,
+            "rd": 43873,
+            "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm"
+          }
+        ]
+      }
+    ],
+    "limitation": "Historical fiscal years, not calendar-aligned. Values are not live market data."
+  },
+  "error": null,
+  "replans": 0,
+  "usage": {
+    "tokens": 0,
+    "model": null
+  }
+}
